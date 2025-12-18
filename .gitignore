@@ -1,0 +1,79 @@
+# =========================
+# Python cache & bytecode
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+env/
+venv/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+*.ipynb~
+
+# =========================
+# Data files (do not commit sensitive datasets)
+# =========================
+DATA/
+*.csv
+*.tsv
+*.parquet
+*.feather
+
+# =========================
+# Outputs & intermediate results
+# =========================
+*.h5
+*.pkl
+*.joblib
+
+# =========================
+# IDE / Editor specific
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.*
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Distribution / packaging
+# =========================
+dist/
+build/
+*.egg
+*.whl
+*.tar.gz
+
+# =========================
+# Keep code, final notebooks, documentation
+# =========================
+# CODE/ and OUTPUT/ are tracked
+*.md
+*.pdf
+*.py
